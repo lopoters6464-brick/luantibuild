@@ -15,7 +15,7 @@ on:
       - 'cmake/Modules/**'
       - 'po/**.po'
       - 'android/**'
-      - '.github/workflows/android.yml'
+      - '.github/workflows/androidbuild.yml'
   pull_request:
     paths:
       - 'lib/**.[ch]'
